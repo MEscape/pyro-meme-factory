@@ -1,0 +1,97 @@
+{
+  "_readme": "RESEARCHED vocabulary. Every entry says where it came from. 'observed' = seen in a real TikTok/YouTube caption, title or on-screen text during research (2026-11-21, see research/RESEARCH_REPORT.md). 'background' = general domain knowledge NOT verified by research; treated with lower trust. 'hypothesis' = untested guess; only ever used as an experimental search term. Learned terms never go in this file: they live in the SQLite DB (source='extracted') so researched and learned terms stay separate. All regex run on FOLDED text: lowercase, umlauts folded (ae/oe/ue), ss for the sharp s.",
+
+  "keywords": [
+    {"term": "pyro meme",                    "status": "seed",      "category": "meme",     "evidence": "hashtag pair #pyro #meme on every sampled @pyros_fourlife video", "confidence": "observed"},
+    {"term": "pyro memes",                   "status": "seed",      "category": "meme",     "evidence": "YouTube channel 'PyroMemes' (compilations 2019, 2022)", "confidence": "observed"},
+    {"term": "feuerwerk meme",              "status": "seed",      "category": "meme",     "evidence": "YouTube: 'Deutschen Memes zum wegwerfen II Silvester Feuerwerk Memes' (channel MEsc)", "confidence": "observed"},
+    {"term": "silvester meme",              "status": "seed",      "category": "silvester","evidence": "same MEsc title; Sonntagsblatt article 'silvester memes'", "confidence": "observed"},
+    {"term": "memecut pyro",                "status": "seed",      "category": "format",   "evidence": "#MemeCut on ~30 of the 40 latest @pyros_fourlife videos", "confidence": "observed"},
+    {"term": "feuerwerk einkaufstour",      "status": "seed",      "category": "shopping", "evidence": "dozens of YouTube titles 'Silvester Feuerwerk Einkaufstour 2025/26'; on-screen text 'Wie ich nach der Einkaufstour mein feuerwerk filme'", "confidence": "observed"},
+    {"term": "feuerwerk einkaufsliste",     "status": "seed",      "category": "shopping", "evidence": "on-screen text 'Sobald meine Eltern meine Einkaufsliste sehen'; YouTube 'Ich BEWERTE eure FEUERWERK-EINKAUFSLISTEN'", "confidence": "observed"},
+    {"term": "lidl feuerwerk",              "status": "seed",      "category": "shopping", "evidence": "'Ich hab alles bei Lidl bekommen', 'POV: Lidl am 29.12', many YouTube titles", "confidence": "observed"},
+    {"term": "pyro eltern",                 "status": "seed",      "category": "family",   "evidence": "'Sobald meine Eltern meine Einkaufsliste sehen'; 'Mama & Papa wissen von NICHTS' (YouTube)", "confidence": "observed"},
+    {"term": "silvester countdown",         "status": "seed",      "category": "format",   "evidence": "'IN 63 TAGEN IST SILVESTER', 'IN 54 TAGEN IST SILVESTER' as daily countdown overlays", "confidence": "observed"},
+    {"term": "pyro humor",                  "status": "seed",      "category": "humor",    "evidence": "search query used in research; mixed results", "confidence": "background"},
+    {"term": "feuerwerker humor",           "status": "candidate", "category": "humor",    "evidence": "no direct sighting", "confidence": "hypothesis"},
+    {"term": "nur pyros verstehen das",     "status": "candidate", "category": "insider",  "evidence": "no direct sighting", "confidence": "hypothesis"},
+    {"term": "wenn der pyro",               "status": "candidate", "category": "humor",    "evidence": "'Wenn die Frau euch ...' style opener seen; the pyro variant was not", "confidence": "hypothesis"},
+    {"term": "pyro starterpack",            "status": "candidate", "category": "format",   "evidence": "no direct sighting", "confidence": "hypothesis"},
+    {"term": "feuerwerk erwartung realitaet","status": "candidate","category": "format",   "evidence": "no direct sighting", "confidence": "hypothesis"}
+  ],
+
+  "hashtags": [
+    {"tag": "memecut",   "status": "seed",      "evidence": "CapCut meme-template tag, on most @pyros_fourlife videos", "confidence": "observed", "generic": false},
+    {"tag": "pyromeme",  "status": "seed",      "evidence": "plausible tag; not seen in sampled captions", "confidence": "hypothesis", "generic": false},
+    {"tag": "feuerwerkmeme", "status": "candidate", "evidence": "not seen", "confidence": "hypothesis", "generic": false},
+    {"tag": "feuerwerkmemes","status": "candidate", "evidence": "not seen", "confidence": "hypothesis", "generic": false},
+    {"tag": "silvestermemes","status": "candidate", "evidence": "not seen", "confidence": "hypothesis", "generic": false},
+    {"tag": "pyro",      "status": "seed",      "evidence": "on every sampled video; GENERIC - brings footage and TF2/gaming too", "confidence": "observed", "generic": true},
+    {"tag": "silvester", "status": "seed",      "evidence": "on every sampled video; GENERIC", "confidence": "observed", "generic": true},
+    {"tag": "feuerwerk", "status": "seed",      "evidence": "on every sampled video; GENERIC", "confidence": "observed", "generic": true},
+    {"tag": "meme",      "status": "seed",      "evidence": "generic meme tag, any topic", "confidence": "observed", "generic": true},
+    {"tag": "einkaufstour", "status": "seed",   "evidence": "'#einkaufstour' on a MrPyroManager duet", "confidence": "observed", "generic": false}
+  ],
+
+  "creators": [
+    {"username": "pyros_fourlife", "platform": "tiktok", "role": "meme_creator",
+     "evidence": "Reference account named by the project owner. Bio: 'Aus liebe zum Feuerwerk, Germany'. 115 videos; of the 40 newest, ~30 carry #MemeCut/#Meme and show cut-out characters over fireworks footage with a German one-line caption.", "confidence": "observed"},
+    {"username": "mrpyromanager", "platform": "tiktok", "role": "personality",
+     "evidence": "German pyro personality (also YouTube MrPyroManager). Mix of memes ('Wenn die Frau euch beim Abendessen wieder zutextet', 'Wer erinnert sich'), duets and ordinary product/police clips - needs per-video analysis, not blanket trust.", "confidence": "observed"}
+  ],
+
+  "fireworks_terms": [
+    "feuerwerk", "pyro", "pyros", "pyrotechnik", "boeller", "boellern", "batterie", "batterien", "rakete", "raketen",
+    "silvester", "kugelbombe", "knallbombe", "knallbomben", "kanonenschlag", "verbund", "vulkan", "fontaene",
+    "einkaufstour", "einkaufsliste", "feuerwerker", "knaller", "bengalo", "leuchtfeuerwerk", "f1", "f2", "zuenden", "gezuendet",
+    "effekte", "schuss", "salut"
+  ],
+  "insider_terms": [
+    "einkaufsliste", "einkaufstour", "feuerwerker", "kugelbombe", "verbund", "batterie", "f1", "f2",
+    "pyro suchti", "pyros", "weco", "nico", "lesli", "hbl", "klasek", "funke", "jokers inferno", "knallbomben",
+    "szene", "kategorie f2", "zuendschnur", "sortiment"
+  ],
+  "shops": ["lidl", "aldi", "penny", "norma", "tedi", "kaufland", "rewe", "action", "pyroland"],
+  "brands": ["weco", "nico", "lesli", "hbl", "klasek", "funke", "jorge", "comet", "broekhoff"],
+
+  "german_markers": [
+    "ich", "du", "wir", "am", "im", "um", "zum", "zur", "vom", "beim", "dass", "ja", "nein", "ihr", "der", "die", "das", "den", "dem", "ein", "eine", "und", "ist", "nicht", "mit", "von", "zu",
+    "fuer", "auf", "bei", "nach", "wenn", "wie", "sobald", "meine", "mein", "meinen", "deine", "eltern", "frau", "mama", "papa",
+    "nachbar", "nachbarn", "wieder", "alles", "kommt", "noch", "mal", "doch", "kauf", "tagen", "weihnachten", "erinnert",
+    "wer", "hab", "habe", "gab", "probleme", "bestellung", "abendessen", "zutextet", "euch", "schon", "nur", "auch"
+  ],
+  "english_markers": [
+    "the", "and", "is", "you", "your", "when", "my", "me", "this", "that", "with", "for", "are", "was", "have", "new",
+    "year", "eve", "fireworks", "show", "best", "of", "in", "on", "to", "it", "its", "how", "what", "who"
+  ],
+
+  "meme_patterns": [
+    {"id": "wenn_opener",     "re": "^\\W*wenn\\b",                         "mechanism": "relatable_situation", "format": "text_situation", "weight": 0.55, "evidence": "'Wenn die Frau euch beim Abendessen wieder zutextet' (MrPyroManager)"},
+    {"id": "wie_ich",         "re": "^\\W*(wie ich|als ich|ich nach|me when)\\b", "mechanism": "relatable_situation", "format": "text_situation", "weight": 0.55, "evidence": "'Wie ich nach der Einkaufstour mein feuerwerk filme:'"},
+    {"id": "wenn_inline",     "re": "\\bwenn (der|die|das|ich|man|du|wir|dein|deine|mein|meine|es|jemand|alle)\\b", "mechanism": "relatable_situation", "format": "text_situation", "weight": 0.4, "evidence": "same construction as the 'Wenn ...' opener, but mid-caption"},
+    {"id": "sobald",          "re": "^\\W*sobald\\b",                       "mechanism": "relatable_situation", "format": "text_situation", "weight": 0.55, "evidence": "'Sobald meine Eltern meine Einkaufsliste sehen'"},
+    {"id": "pov",             "re": "^\\W*pov\\b",                          "mechanism": "relatable_situation", "format": "pov",            "weight": 0.6,  "evidence": "'POV: Lidl am 29.12'"},
+    {"id": "wer_erinnert",    "re": "wer erinnert sich",                    "mechanism": "relatable_situation", "format": "image_slideshow","weight": 0.5,  "evidence": "'Wer erinnert sich' nostalgia slideshow"},
+    {"id": "countdown",       "re": "\\bin \\d+ tagen (ist|kommt) silvester","mechanism": "insider_reference",   "format": "text_countdown", "weight": 0.45, "evidence": "'IN 63 TAGEN IST SILVESTER'"},
+    {"id": "seasonal_line",   "re": "nach weihnachten kommt silvester",     "mechanism": "relatable_situation", "format": "text_situation", "weight": 0.45, "evidence": "'Nach weihnachten kommt Silvester'"},
+    {"id": "quote_punchline", "re": "^\\W*[\"'„“»]\\s*(ich|wir|das|du)\\b", "mechanism": "unexpected_punchline", "format": "text_situation", "weight": 0.35, "evidence": "'„Ich hab alles bei Lidl bekommen“'"},
+    {"id": "system_error",    "re": "es gab probleme",                      "mechanism": "parody",              "format": "screenshot_meme","weight": 0.5,  "evidence": "'Es gab Probleme bei deiner Bestellung' (error-message parody, OCR only)"},
+    {"id": "expectation",     "re": "(erwartung|erwartet).{0,12}(realitaet|wirklichkeit)|expectation.{0,8}reality", "mechanism": "comparison", "format": "before_after", "weight": 0.6, "evidence": "classic format, not yet seen in German pyro sample"},
+    {"id": "kauf_doch_mal",   "re": "kauf doch mal das",                    "mechanism": "insider_reference",   "format": "reaction_clip",  "weight": 0.5,  "evidence": "'Kauf doch mal das Oeko Feuerwerk' (streamer reaction)"},
+    {"id": "nur_pyros",       "re": "(nur|jeder) (pyros?|feuerwerker) (verstehen|kennt)", "mechanism": "insider_reference", "format": "text_situation", "weight": 0.6, "evidence": "hypothesis"},
+    {"id": "family_person",   "re": "\\b(meine|meiner|mein) (eltern|mutter|mama|papa|vater|frau|freundin|nachbar|nachbarn|oma|opa)\\b", "mechanism": "relatable_situation", "format": "text_situation", "weight": 0.35, "evidence": "'Sobald meine Eltern', 'Wenn die Frau'"}
+  ],
+  "weak_meme_tags": ["meme", "memes", "memecut", "lustig", "humor", "funny", "comedy", "witzig"],
+  "laugh_emoji": ["😂", "🤣", "😁", "😆", "💀"],
+
+  "exclusion_patterns": [
+    {"re": "\\btf2\\b|team fortress|\\bgameplay\\b|\\bmmph\\b|pyro main|pyrocynical|\\bvalorant\\b|\\bfortnite\\b|\\bminecraft\\b|\\broblox\\b", "why": "Team Fortress 2 / gaming 'Pyro'", "evidence": "KYM search results for 'pyro meme' are all game/YouTuber content"},
+    {"re": "flash warning|\\bk-?pop\\b|\\banime\\b|edit audio", "why": "TikTok 'Pyro (extended mix)' transition trend", "evidence": "Know Your Meme: Flash Warning TikTok Transitions"},
+    {"re": "\\bdiwali\\b|\\bphatake\\b|\\bphataka\\b", "why": "Indian Diwali content, not German", "evidence": "YouTube search result #diwalimeme"}
+  ],
+  "promo_patterns": ["rabattcode", "jetzt bestellen", "im shop", "gutschein", "link in bio", "anzeige", "werbung", "gewinnspiel", "rabatt", "code:", "sponsored", "ad:"],
+  "promo_tags": ["werbung", "anzeige", "ad", "sponsored"],
+  "footage_patterns": ["show", "finale", "4k", "unboxing", "test", "review", "vorstellung", "vergleich", "kompletter", "live", "reaction", "compilation", "bewertet", "bewerte", "haul", "einkauf", "sortiment", "neuheit", "boellerverbot", "debatte", "feuerwehr", "polizei", "nachrichten", "stream", "livestream"],
+  "ui_words": ["follower", "followers", "gefolgt", "folge ich", "likes", "teilen", "kommentare", "antworten", "profil", "tiktok", "instagram", "youtube", "insta"],
+  "watermark_patterns": ["^@[\\w.]+$", "^tiktok$", "^youtube[: ]", "^insta(gram)?[: ]", "tiktok\\s*@", "^\\w+\\.\\w+$"]
+}

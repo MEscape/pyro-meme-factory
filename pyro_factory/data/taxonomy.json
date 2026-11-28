@@ -1,0 +1,51 @@
+{
+  "_readme": "Multi-label taxonomy. status='observed' means at least one real video in research/examples.json shows it; 'suggested' came from the project brief and has NOT been seen yet. The vision model may only pick ids from these lists; anything else it proposes is stored as a proposed label for human review, never silently added.",
+
+  "content_categories": {
+    "shopping_spending":   {"status": "observed",  "de": "Einkaufsliste / Einkaufstour / Geld ausgeben", "note": "Einkaufsliste, Lidl/Aldi/Tedi, haul jokes"},
+    "parents_family":      {"status": "observed",  "de": "Eltern, Frau, Familie reagieren", "note": "'Sobald meine Eltern meine Einkaufsliste sehen'"},
+    "silvester_anticipation": {"status": "observed","de": "Silvester-Vorfreude / Countdown", "note": "NEW (not in brief): 'IN 63 TAGEN IST SILVESTER', 'Nach weihnachten kommt Silvester'"},
+    "pyro_insider":        {"status": "observed",  "de": "Pyro-Szene Insider", "note": "needs scene knowledge: Einkaufsliste, brands, product names"},
+    "community_nostalgia": {"status": "observed",  "de": "Community-Nostalgie", "note": "NEW: 'Wer erinnert sich' slideshow of old pyro-community clips"},
+    "personality_skit":    {"status": "observed",  "de": "Pyro-Personality Skit / Lifestyle", "note": "NEW: humour by a pyro creator that is not about fireworks itself ('Wenn die Frau euch zutextet')"},
+    "supermarket_chaos":   {"status": "observed",  "de": "Supermarkt-Ansturm (Lidl am 29.12)", "note": "NEW: 'POV: Lidl am 29.12' with monkeys/bananas"},
+    "silvester_situation": {"status": "suggested", "de": "Silvester-Situationen", "note": ""},
+    "pyro_addiction":      {"status": "suggested", "de": "Pyro-Sucht / Obsession", "note": ""},
+    "neighbors_public":    {"status": "suggested", "de": "Nachbarn und Öffentlichkeit", "note": ""},
+    "expectation_reality": {"status": "suggested", "de": "Erwartung vs Realität", "note": ""},
+    "product_joke":        {"status": "suggested", "de": "Produktwitze", "note": ""},
+    "community_reference": {"status": "suggested", "de": "Community-Personen / Referenzen", "note": ""},
+    "general_comedy_fireworks_footage": {"status": "suggested", "de": "Allgemeine Comedy mit Feuerwerksmaterial", "note": ""}
+  },
+
+  "visual_formats": {
+    "cutout_over_footage": {"status": "observed",  "note": "NEW 'MemeCut': person/character cut out (green-screen style) and composited over fireworks footage or a wall/shelf of firework packaging, plus one static German caption. Dominant format of the reference creator."},
+    "reaction_clip":       {"status": "observed",  "note": "streamer/person reaction over fireworks background"},
+    "movie_tv_reference":  {"status": "observed",  "note": "recognisable TV/film character as reaction (e.g. serious-face still); character identity must be confirmed by a human"},
+    "pov":                 {"status": "observed",  "note": "'POV: Lidl am 29.12'"},
+    "image_slideshow":     {"status": "observed",  "note": "'Wer erinnert sich'"},
+    "screenshot_meme":     {"status": "observed",  "note": "TikTok profile page / error dialog used as the canvas"},
+    "text_countdown":      {"status": "observed",  "note": "'IN n TAGEN IST SILVESTER' series"},
+    "text_situation":      {"status": "observed",  "note": "single caption line sets up the situation: Wenn / Wie ich / Sobald"},
+    "picture_in_picture":  {"status": "observed",  "note": "unrelated viral clip (monkeys) inset over fireworks shelf"},
+    "greenscreen":         {"status": "suggested", "note": "folded into cutout_over_footage unless the creator is visibly in front of a replaced background"},
+    "split_screen":        {"status": "suggested", "note": ""},
+    "before_after":        {"status": "suggested", "note": ""},
+    "text_only_video":     {"status": "suggested", "note": ""},
+    "static_image_text":   {"status": "suggested", "note": ""},
+    "mixed_overlays":      {"status": "suggested", "note": ""}
+  },
+
+  "humor_mechanisms": {
+    "relatable_situation": {"status": "observed",  "note": "most common: Wenn/Wie ich/Sobald + familiar pyro situation"},
+    "reaction":            {"status": "observed",  "note": "face or body reaction carries the punchline"},
+    "exaggeration":        {"status": "observed",  "note": "over-the-top reactions to shopping lists / prices"},
+    "insider_reference":   {"status": "observed",  "note": "needs scene knowledge"},
+    "unexpected_punchline":{"status": "observed",  "note": "quote caption followed by a violent/absurd reaction clip"},
+    "parody":              {"status": "observed",  "note": "system error message parody"},
+    "irony":               {"status": "suggested", "note": ""},
+    "sarcasm":             {"status": "suggested", "note": ""},
+    "comparison":          {"status": "suggested", "note": ""},
+    "wordplay":            {"status": "suggested", "note": ""}
+  }
+}
