@@ -1,0 +1,48 @@
+# --- Secrets & OAuth credentials (never commit)
+.env
+.env.*
+!.env.example
+client_secret*.json
+*credentials*.json
+*token*.json
+settings.json
+*.pem
+*.key
+
+# --- Project runtime data, media library & exports
+/runtime/
+/results/
+/library/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.bak
+*.log
+*.part.mp4
+
+# --- Python bytecode, caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
