@@ -1,0 +1,18 @@
+requests>=2.31.0
+# video analysis
+yt-dlp[default,curl-cffi]>=2026.1.1      # curl-cffi lets yt-dlp present a real browser's TLS fingerprint to TikTok
+imageio-ffmpeg>=0.5      # ffmpeg binary: merges YouTube video + audio into one mp4 (skip it if ffmpeg is installed)
+deno>=2                  # JavaScript runtime yt-dlp needs for YouTube's player code (skip it if deno/node is installed)
+opencv-python-headless>=4.9
+rapidocr-onnxruntime>=1.2.3      # 1.2.3 is the newest release installable on Python 3.13+; it pulls onnxruntime
+imagehash>=4.3
+pillow>=10
+numpy>=1.26
+# optional
+# TikTokApi>=7.3.0         # only for connector "tiktokapi" (hashtag/keyword search); also: python -m playwright install chromium
+# playwright>=1.36.0
+# review window + research studio (python main.py ui)
+PySide6-Essentials>=6.7
+PySide6-Addons>=6.7        # QtMultimedia: playing downloaded videos
+PySide6-WebEngine>=6.7     # embedded YouTube preview
+rembg>=2.0.50              # background removal for memes without greenscreen (pulls onnxruntime, numba, scikit-image); downloads its model (5-170 MB) on first use
